@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-image: url(img//monitosmejorcalite.jpeg);
+    background-size: cover;
+}
+
+header{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    width: 405px;
+    padding: 15px;
+    background-color: rgba(255, 192, 203, 0.61);
+    margin: 0 auto;
+    border: 4px rgb(151, 111, 85) dashed;
+    text-align: center;
+    margin-top: 20px;
+}
+
+p{
+    color: rgb(151, 111, 85);
+}
+
+.box{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    width: 203px;
+    padding: 15px;
+    background-color: rgba(255, 192, 203, 0.61);
+    margin: 0 auto;
+    border: 4px rgb(151, 111, 85) dashed;
+    text-align: center;
+    margin-top: 30px;
+    color: rgb(151, 111, 85);
+}
+
+p:hover{
+    color: rgb(124, 87, 62);
+}

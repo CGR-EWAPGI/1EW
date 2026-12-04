@@ -1,0 +1,111 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    background-color: black;
+}
+
+header{
+    width: 1330px;
+    height: 145px;
+    color: white;
+    margin-top: 50px;
+
+}
+
+
+nav{
+    float: right;
+}
+
+.nav{
+    display: inline;
+}
+
+.barranav{
+    color: white;
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 0 20px;
+    font-size: 25px;
+}
+
+.destacado{
+    background-color: white;
+    padding: 10px;
+    color: black;
+}
+
+
+
+main{
+    width: 1330;
+    height: 805px;
+    margin: 0 11px;
+}
+
+.galería1{
+    float: left;
+    margin: 5px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.galería2{
+    float: right;
+    margin: 5px;
+    margin-left: 10px;
+}
+
+.galería3{
+    float: right;
+    margin: 5px;
+    margin-right: 25px;
+}
+
+.galería4{
+    float: left;
+    margin: 5px;
+}
+
+
+
+footer{
+    width: 1330px;
+    height: 150px;
+    font-size: 20px;   
+}
+
+.txtfooter{
+    color: white;
+    padding-top: 50px;
+    margin: 0 35px;
+    padding-bottom: 30px;    
+}
+
+.logo2{
+    float: right;
+    margin: 12px;
+}
+
+.logorrss{
+    display: inline;
+    margin: 0 auto;
+}
+
+.rrss1{
+    width: 40px;
+    height: 40px;
+    margin: 20px 107px;
+}
+
+pre{
+    margin-top: 20px;
+}
+
+.info{
+    color: white;
+    text-decoration: none;
+    margin: 0 315px;
+    padding-bottom: 70px;
+    font-family: 'Times New Roman', Times, serif;
+}

@@ -1,0 +1,134 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    background-color: black;
+}
+
+header{
+    width: 1330px;
+    height: 145px;
+    color: white;
+    margin-top: 50px;
+
+}
+
+
+nav{
+    float: right;
+}
+
+.nav{
+    display: inline;
+}
+
+.barranav{
+    color: white;
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 0 20px;
+    font-size: 25px;
+}
+
+.destacado{
+    background-color: white;
+    padding: 10px;
+    color: black;
+}
+
+
+
+main{
+    height: 550px;
+    color: white;
+}
+
+.GHPT6{
+    margin-top: 17px;
+    margin-left: 10px;
+    float: left;
+}
+
+
+.integrantes1{
+    float: right;
+    margin: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.integrantes2{
+    float: right;
+    margin: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+
+.biografía{
+    text-align: center;
+    width: 1291px;
+    height: 40px;
+    font-size: 30px;
+    color: white;
+    padding: 30px;
+    font-weight: bolder;
+}
+
+.biotxt{
+    margin-left: 25px;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.lista{
+    color: white;
+    margin-left: 95px;
+    margin-bottom: 45px;
+}
+
+
+
+
+footer{
+    width: 1330px;
+    height: 150px;
+    font-size: 20px;   
+}
+
+.txtfooter{
+    color: white;
+    padding-top: 50px;
+    margin: 0 35px;
+    padding-bottom: 30px;    
+}
+
+.logo2{
+    float: right;
+    margin: 12px;
+}
+
+.logorrss{
+    display: inline;
+    margin: 0 auto;
+}
+
+.rrss1{
+    width: 40px;
+    height: 40px;
+    margin: 20px 107px;
+}
+
+pre{
+    margin-top: 20px;
+}
+
+.info{
+    color: white;
+    text-decoration: none;
+    margin: 0 315px;
+    padding-bottom: 70px;
+    font-family: 'Times New Roman', Times, serif;
+}
