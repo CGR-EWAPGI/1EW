@@ -38,6 +38,9 @@ p{
     color: rgb(151, 111, 85);
 }
 
+a:link{
+    color: rgb(151, 111, 85);
+}
 p:hover{
     color: rgb(124, 87, 62);
 }
