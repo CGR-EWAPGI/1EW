@@ -46,7 +46,10 @@ main{
     background-color: bisque;
 }
 
-main:hover{
+h2:hover{
+    background-color: red;    
+}
+p:hover{
     background-color: red;    
 }
 
