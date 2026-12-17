@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor{
+    background-color: grey;
+    margin: 0 auto;
+    width: 80vw;
+    height: 70vh;
+}
+
+.cuadro1{
+    width: 60vw;
+    height: 30vh;
+    background-color: deeppink;
+}
+
+.cuadro2{
+    width: 20vw;
+    height: 30vh;
+    background-color: green;
+}
+
+.pie{
+    width: 80vw;
+    height: 10vh;
+    background-color: red;
+}
