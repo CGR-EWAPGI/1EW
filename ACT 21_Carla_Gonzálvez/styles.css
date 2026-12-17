@@ -13,13 +13,13 @@
 .cuadro1{
     width: 60vw;
     height: 30vh;
-    background-color: deeppink;
+    background-color:magenta;
 }
 
 .cuadro2{
     width: 20vw;
     height: 30vh;
-    background-color: green;
+    background-color: lawngreen;
 }
 
 .pie{

@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor{
+    display: flex;
+    margin: 3vw auto;
+    width: 90vw;
+    height: 100vh;
+    border: 0.1vw solid black;
+}
+
+.nombres{
+    margin: 1vw;
+    padding: 0.5vw;
+    background-color: rgb(186, 162, 209);
+    color: white;
+    font-size: 18px;
+}

@@ -14,34 +14,39 @@
 .box{
     width: 200px;
     height: 200px;
-    margin-top: 60px;
     text-align: center;
 }
 
 .rosa1{
+    padding: 60px;
     background-color:rgb(241, 204, 210) ;
 }
 
 .rosa2{
+    padding: 60px;
     background-color:rgb(252, 173, 186) ;
     flex-grow: 2;
 }
 
 .rosa3{
+    padding: 60px;
     background-color:rgb(255, 153, 170) ;
     flex-shrink: 15;
 }
 
 .rosa4{
+    padding: 60px;
     background-color:rgb(231, 125, 143) ;
     flex-grow: 2;
 }
 
 .rosa5{
+    padding: 60px;
     background-color:rgb(197, 65, 87) ;
 }
 
 .rosa6{
+    padding: 60px;
     background-color:rgb(190, 38, 63) ;
 }
 
