@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(238, 219, 228);
+}
+
+
+
+.contenedor{
+    display: flex;
+}
+
+header,
+section,
+main{
+    flex-wrap: wrap;
+}
+
+h1,
+h3,
+a{
+    text-align: center;
+    margin: 2vw auto;
+    color: palevioletred;
+}
+
+img{
+    margin-left: 2vw;
+    width: 30vw;
+}
+
+li{
+    display: inline;
+}
+
+img{
+    filter:blur(2px);
+}
+
+img:hover{
+    filter: blur(0px);
+}
+
+a:link h3{
+    color: palevioletred;
+}
+
+a:hover h3{
+    color: rgb(156, 44, 81);
+}
